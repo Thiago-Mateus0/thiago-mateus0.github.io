@@ -12,8 +12,8 @@ export const profile = {
     en: "Full-stack developer",
   } as L,
   bio: {
-    pt: "Estudante de Ciência da Computação. Desenvolvo o sistema de gestão que um estúdio fotográfico usa no dia a dia e ferramentas em que a IA sugere e uma pessoa confirma, como o Tria, plataforma de provas no padrão ENEM para professores.",
-    en: "Computer Science student. I build the management system a photo studio uses day to day, and tools where the AI suggests and a person confirms, like Tria, an ENEM-style exam platform for teachers.",
+    pt: "Desenvolvedor de software e estudante de Ciência da Computação. Construo e mantenho em produção o sistema de gestão de um estúdio fotográfico e o Tria, plataforma de provas no padrão ENEM para professores. Atuo em back-end, banco de dados e IA aplicada, com a decisão final sempre nas mãos de uma pessoa.",
+    en: "Software developer and Computer Science student. I build and maintain in production a photo studio's management system and Tria, an ENEM-style exam platform for teachers. I work on back-end, databases and applied AI, always keeping the final decision in a person's hands.",
   } as L,
 };
 
