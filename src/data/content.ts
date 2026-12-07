@@ -61,6 +61,7 @@ export const projects: Project[] = [
   {
     slug: "tria",
     featured: true,
+    image: "/projetos/tria.png",
     name: "trIA",
     desc: {
       pt: "Plataforma em produção para professores montarem provas e simulados no padrão ENEM com apoio de IA. O professor monta, revisa e decide cada questão, e a ferramenta sugere conteúdo a partir da Matriz de Referência do ENEM. Em uso por 2 professores em 2 escolas. Back-end em Go com PostgreSQL 16 (RDS), telas em JavaScript sem framework, engine de IA em Python e site de apresentação em Astro. Infraestrutura na AWS (EC2 com Caddy, ECR, CloudFormation, Secrets Manager e CloudWatch). Mais de 1.100 funções de teste automatizado em Go, JavaScript e Python.",
