@@ -12,8 +12,8 @@ export const profile = {
     en: "Full-stack developer",
   } as L,
   bio: {
-    pt: "Desenvolvedor de software. Construo e mantenho em produção o sistema de gestão de um estúdio fotográfico e o Tria, plataforma de provas no padrão ENEM para professores. Atuo em back-end, banco de dados e IA aplicada, com a decisão final sempre nas mãos de uma pessoa.",
-    en: "Software developer. I build and maintain in production a photo studio's management system and Tria, an ENEM-style exam platform for teachers. I work on back-end, databases and applied AI, always keeping the final decision in a person's hands.",
+    pt: "Desenvolvedor de software. Construo e mantenho em produção o sistema de gestão de um estúdio fotográfico e o trIA, plataforma de provas no padrão ENEM para professores. Atuo em back-end, banco de dados e IA aplicada, com a decisão final sempre nas mãos de uma pessoa.",
+    en: "Software developer. I build and maintain in production a photo studio's management system and trIA, an ENEM-style exam platform for teachers. I work on back-end, databases and applied AI, always keeping the final decision in a person's hands.",
   } as L,
 };
 
@@ -61,7 +61,7 @@ export const projects: Project[] = [
   {
     slug: "tria",
     featured: true,
-    name: "Tria",
+    name: "trIA",
     desc: {
       pt: "Plataforma em produção para professores montarem provas e simulados no padrão ENEM com apoio de IA. O professor monta, revisa e decide cada questão, e a ferramenta sugere conteúdo a partir da Matriz de Referência do ENEM. Em uso por 2 professores em 2 escolas. Back-end em Go com PostgreSQL 16 (RDS), telas em JavaScript sem framework, engine de IA em Python e site de apresentação em Astro. Infraestrutura na AWS (EC2 com Caddy, ECR, CloudFormation, Secrets Manager e CloudWatch). Mais de 1.100 funções de teste automatizado em Go, JavaScript e Python.",
       en: "Production platform for teachers to build ENEM-style exams and practice tests with AI support. The teacher builds, reviews and decides every question, and the tool suggests content based on the ENEM Reference Matrix. In use by 2 teachers at 2 schools. Go backend with PostgreSQL 16 (RDS), framework-free JavaScript front end, a Python AI engine and a presentation site in Astro. Infrastructure on AWS (EC2 with Caddy, ECR, CloudFormation, Secrets Manager and CloudWatch). Over 1,100 automated test functions across Go, JavaScript and Python.",
