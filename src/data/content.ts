@@ -8,8 +8,8 @@ export const profile = {
   // preencha para exibir o botão de e-mail no contato
   email: "thiago.mateustech@gmail.com",
   role: {
-    pt: "Desenvolvedor full-stack",
-    en: "Full-stack developer",
+    pt: "Desenvolvedor back-end",
+    en: "Back-end developer",
   } as L,
   bio: {
     pt: "Desenvolvedor de software. Construo e mantenho em produção o sistema de gestão de um estúdio fotográfico e o trIA, plataforma de provas no padrão ENEM para professores. Atuo em back-end, banco de dados e IA aplicada, com a decisão final sempre nas mãos de uma pessoa.",
@@ -143,6 +143,15 @@ export type TimelineItem = {
 };
 
 export const timeline: TimelineItem[] = [
+  {
+    period: "nov 2026 — ",
+    title: {
+      pt: "Cofundador e desenvolvedor back-end (atual)",
+      en: "Co-founder and back-end developer (current)",
+    },
+    place: "trIA",
+    kind: "work",
+  },
   {
     period: "jul 2026 — ",
     title: {
